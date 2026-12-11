@@ -15,7 +15,7 @@ repos:
 
   # Shell script linting
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: 99470f5e12208ff0fb17ab81c3c494f7620a1d8d  # frozen: v0.11.0
+    rev: fa7775332effdcc0cc63c567b64307237ac8f875  # frozen: v0.12.0
     hooks:
       - id: shellcheck
         args: [--severity=error]
